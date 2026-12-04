@@ -103,6 +103,34 @@ A desktop application designed to manage pharmacy operations and records.
 
 ---
 
+## 🏆 Certifications & Achievements
+
+### 🌐 Cisco Networking Academy
+
+**Networking Basics**
+
+![Cisco Networking Basics](https://img.shields.io/badge/Cisco-Networking_Basics-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+
+- Issued by: Cisco
+- Issue Date: August 19, 2025
+- Credential: Verified on Credly
+
+[![View Credential](https://img.shields.io/badge/VIEW_CREDENTIAL-Credly-2E9B70?style=for-the-badge)](https://www.credly.com/badges/3c3f0563-c8a7-4d32-8837-173840108ec7/public_url)
+
+---
+
+### 🤖 AWS AI & ML Scholarship
+
+**Challenge Completion Badge**
+
+[![AWS Challenge Badge](https://cdn.getblueshift.com/bee/images/ed5b8755-0989-4944-9ca5-287bb68e4a22/Challenge%20Completion%20Badge_Light.png)](https://cdn.getblueshift.com/bee/images/ed5b8755-0989-4944-9ca5-287bb68e4a22/Challenge%20Completion%20Badge_Light.png)
+
+**Project Achievement: Analyze Data**
+
+[![AWS Analyze Data Badge](https://cdn.getblueshift.com/bee/images/ed5b8755-0989-4944-9ca5-287bb68e4a22/AWS%20AI%20%26%20ML%20Scholarship%20Badges%20-%20Project%20-%20Analyze%20Data%20-%20Dark%403x.jpg)](https://cdn.getblueshift.com/bee/images/ed5b8755-0989-4944-9ca5-287bb68e4a22/AWS%20AI%20%26%20ML%20Scholarship%20Badges%20-%20Project%20-%20Analyze%20Data%20-%20Dark%403x.jpg)
+
+---
+
 ## 📚 Currently Learning
 
 🔹 Cisco Routing & Switching
