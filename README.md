@@ -1,59 +1,77 @@
 
-# SAMEH ABO ELKHAIR
-### COMPUTER NETWORKS STUDENT | ASPIRING NETWORK ENGINEER
+# 👋 Hi, I'm Sameh Abo Elkhair
 
-**Networking • Routing & Switching • Network Administration • NOC Operations**
+### 🌐 Computer Networks Student | Aspiring Network Engineer
 
-![Cisco](https://img.shields.io/badge/CISCO-Networking-049FD9?style=flat-square&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-0078D4?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-Network_Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Administration-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&width=750&lines=Computer+Networking+Enthusiast;Cisco+Routing+%26+Switching;Network+Administration;NOC+Operations+%26+Monitoring;Linux+%26+Network+Troubleshooting)
 
----
-
-## 01 / PROFESSIONAL PROFILE
-
-Computer Networks student at **Borg El Arab Technological University**, focused on building practical skills in network infrastructure, routing, switching, and network administration.
-
-Interested in understanding how networks operate, troubleshooting connectivity issues, configuring network devices, and improving infrastructure reliability.
-
-Currently developing hands-on experience through Cisco Packet Tracer labs, Linux administration, and networking projects.
+![Cisco](https://img.shields.io/badge/CISCO-Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Networking](https://img.shields.io/badge/NETWORK-ENGINEERING-0078D4?style=for-the-badge)
+![NOC](https://img.shields.io/badge/NOC-OPERATIONS-123456?style=for-the-badge)
 
 ---
 
-## 02 / CORE NETWORKING SKILLS
+## 👨‍💻 About Me
 
-| Domain | Skills & Technologies |
-|---|---|
-| Networking Fundamentals | OSI Model, TCP/IP, IPv4, IPv6, Subnetting |
-| Routing | Static Routing, OSPF, EIGRP |
-| Switching | VLANs, Trunking, STP, Inter-VLAN Routing |
-| Network Services | DHCP, DNS, NAT |
-| Network Troubleshooting | Ping, Traceroute, Wireshark |
-| Network Security | Firewalls, ACLs, VPN Fundamentals |
-| Operating Systems | Linux, Windows Administration |
+🎓 Computer Networks Student at **Borg El Arab Technological University**.
 
----
+🌍 Based in Egypt.
 
-## 03 / NETWORKING TOOLS
+🔹 Passionate about Network Engineering and IT Infrastructure.
 
-| Tool | Purpose |
-|---|---|
-| Cisco Packet Tracer | Network design and simulation |
-| Wireshark | Packet capture and traffic analysis |
-| GNS3 | Network emulation and labs |
-| Linux Terminal | System and network administration |
-| Git & GitHub | Project documentation and version control |
+🔹 Interested in Routing, Switching, and Network Administration.
+
+🔹 Exploring Cybersecurity and Network Monitoring.
+
+🔹 Practicing Linux and Windows Administration.
+
+🔹 Building practical projects to improve my technical skills.
 
 ---
 
-## 04 / FEATURED PROJECTS
+## 🛠️ Technical Skills
 
-### 01. Cisco Networking Labs
-[View Repository](https://github.com/abwalkhyrsameh-blip/Networking-Labs)
+### 🌐 Networking & Infrastructure
 
-Practical networking experiments using Cisco Packet Tracer.
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat-square)
+![Routing](https://img.shields.io/badge/Routing-0078D4?style=flat-square)
+![Switching](https://img.shields.io/badge/Switching-0078D4?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-1679A7?style=flat-square)
+![OSPF](https://img.shields.io/badge/OSPF-00599C?style=flat-square)
+![DHCP](https://img.shields.io/badge/DHCP-1679A7?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-0078D4?style=flat-square)
 
+### 📡 Networking Tools
+
+![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![GNS3](https://img.shields.io/badge/GNS3-3B5998?style=flat-square)
+
+### 💻 Operating Systems
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+### ⚙️ Programming & Tools
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🌐 01. Cisco Networking Labs
+
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/abwalkhyrsameh-blip/Networking-Labs)
+
+Practical networking experiments and configurations using Cisco Packet Tracer.
+
+**Labs Include:**
 - Basic LAN Configuration
 - Routing Between Two LANs
 - DHCP Configuration
@@ -61,58 +79,67 @@ Practical networking experiments using Cisco Packet Tracer.
 - Router-on-a-Stick / Inter-VLAN Routing
 - Cisco ASA Firewall Lab
 
-**Focus:** Routing, Switching, Network Configuration, Troubleshooting.
+**Focus:** Routing • Switching • Network Configuration • Troubleshooting
 
 ---
 
-### 02. TCP Client-Server Chat
-[View Repository](https://github.com/abwalkhyrsameh-blip/TCP-Client-Server-Chat)
+### 💬 02. TCP Client-Server Chat
 
-A multi-client communication application developed using Java TCP Sockets.
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/abwalkhyrsameh-blip/TCP-Client-Server-Chat)
 
-**Focus:** TCP Communication, Client-Server Architecture, Socket Programming, Multithreading.
+A multi-client communication application developed using Java TCP Sockets and Java Swing.
 
----
-
-### 03. Pharmacy Management System
-[View Repository](https://github.com/abwalkhyrsameh-blip/PharmacyProject)
-
-A desktop application developed using Java Swing and MySQL.
-
-**Focus:** Java Development, Database Management, JDBC.
+**Technologies:** Java • TCP • Socket Programming • Multithreading
 
 ---
 
-## 05 / CURRENT LEARNING PATH
+### 💊 03. Pharmacy Management System
 
-- Cisco Routing & Switching
-- Advanced Subnetting and VLSM
-- Network Monitoring and Troubleshooting
-- Linux System Administration
-- Windows Server Fundamentals
-- Network Security
-- NOC Operations
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/abwalkhyrsameh-blip/PharmacyProject)
+
+A desktop application designed to manage pharmacy operations and records.
+
+**Technologies:** Java • Java Swing • MySQL • JDBC
 
 ---
 
-## 06 / CAREER OBJECTIVE
+## 📚 Currently Learning
 
-Interested in opportunities such as:
+🔹 Cisco Routing & Switching
 
-- Junior Network Engineer
-- NOC Engineer
-- Network Support Engineer
-- IT Infrastructure Intern
+🔹 Advanced Subnetting and VLSM
+
+🔹 Network Troubleshooting
+
+🔹 Linux System Administration
+
+🔹 Windows Administration
+
+🔹 Network Security
+
+🔹 NOC Operations Fundamentals
 
 ---
 
-## 07 / CONNECT
+## 🎯 Career Interests
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameh-abo-elkhair-a973a1362/)
-[![GitHub](https://img.shields.io/badge/GITHUB-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abwalkhyrsameh-blip)
+- 🌐 Junior Network Engineer
+- 🖥️ NOC Engineer
+- 🔧 Network Support Engineer
+- 🛡️ IT Infrastructure & Network Security
 
 ---
 
-<p align="center">
-  <b>BUILD • CONFIGURE • TROUBLESHOOT • IMPROVE</b>
-</p>
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameh-abo-elkhair-a973a1362/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abwalkhyrsameh-blip)
+
+---
+
+### 💡 My Philosophy
+
+**BUILD • CONFIGURE • TROUBLESHOOT • IMPROVE**
+
+*"Learning by doing, improving every day."* 🚀
